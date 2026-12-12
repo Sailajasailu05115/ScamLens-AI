@@ -1,15 +1,19 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ScamLens AI</title>
+  <title>ScamLens AI | Smart Job Safety</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <b>🛡 ScamLens <span>AI</span></b>
+  <a class="brand" href="#">
+    <span class="brand-icon">🛡️</span>
+    ScamLens <span class="brand-ai">AI</span>
+  </a>
   <nav>
     <a href="#check">Job Scanner</a>
     <a href="#company">Company Intelligence</a>
@@ -19,16 +23,40 @@
 <main>
 
   <section class="hero">
-    <small>SMARTER JOB SAFETY</small>
-    <h1>Don't let a fake job<br><em>steal your future.</em></h1>
-    <p>Review suspicious job offers and research company information before sharing money or personal details.</p>
-    <a class="btn" href="#check">Analyze a job →</a>
+    <div class="hero-content">
+      <span class="hero-tag">✦ SMARTER JOB SAFETY PLATFORM</span>
+      <h1>Find scams before<br>they <em>find you.</em></h1>
+      <p>
+        Make smarter career decisions. Analyze suspicious job offers
+        and explore company information before sharing your money
+        or personal details.
+      </p>
+      <a class="btn hero-btn" href="#check">Start Job Analysis <span>→</span></a>
+      <div class="hero-note">🔒 Your job safety starts here</div>
+    </div>
+    <div class="hero-visual">
+      <div class="shield-circle">
+        <div class="shield">🛡️</div>
+      </div>
+      <div class="floating-card card-one">✓ Job offer analysis</div>
+      <div class="floating-card card-two">✦ Company research</div>
+    </div>
   </section>
 
-  <section class="panel" id="check">
-    <small>JOB SCAM SCANNER</small>
-    <h2>Check a job offer</h2>
-    <p>Enter the available details. Only the description is required.</p>
+  <section class="section-heading" id="check">
+    <span class="section-tag">01 — JOB SCAM DETECTION</span>
+    <h2>Check before you <em>accept.</em></h2>
+    <p>Analyze job details and identify possible warning signs.</p>
+  </section>
+
+  <section class="panel scanner-panel">
+    <div class="panel-heading">
+      <div class="panel-icon purple-icon">🔍</div>
+      <div>
+        <h2>Job Offer Scanner</h2>
+        <p>Enter the available details. Only the description is required.</p>
+      </div>
+    </div>
 
     <form id="f">
       <div class="grid">
@@ -57,47 +85,64 @@
         </label>
       </div>
 
-      <button class="btn">Analyze job offer →</button>
+      <button class="btn" type="submit">Analyze Job Offer →</button>
     </form>
 
     <div id="result" hidden></div>
   </section>
 
-  <section class="panel" id="company">
-    <small>PUBLIC-SOURCE RESEARCH</small>
-    <h2>Company Intelligence</h2>
-    <p>Search a company to retrieve available public information.</p>
+  <section class="section-heading company-heading" id="company">
+    <span class="section-tag">02 — COMPANY VERIFICATION</span>
+    <h2>Know the company <em>behind the offer.</em></h2>
+    <p>Explore publicly available company information before applying.</p>
+  </section>
+
+  <section class="panel company-panel">
+    <div class="panel-heading">
+      <div class="panel-icon cyan-icon">🏢</div>
+      <div>
+        <h2>Company Intelligence</h2>
+        <p>Search a company to retrieve available public information.</p>
+      </div>
+    </div>
 
     <form id="companyForm">
       <label>Company name
         <input id="companyQuery" name="companyQuery" required minlength="2" placeholder="Example: Microsoft">
       </label>
 
-      <button class="btn" id="companySearchButton" type="submit">
-        Search company →
+      <button class="btn company-btn" id="companySearchButton" type="submit">
+        Search Company →
       </button>
     </form>
 
     <div id="companyResult" hidden></div>
   </section>
 
-  <section class="tips">
-    <h2>Warning signs to watch</h2>
+  <section class="tips-section">
+    <div class="section-heading">
+      <span class="section-tag">03 — STAY ALERT</span>
+      <h2>Warning signs to <em>watch.</em></h2>
+      <p>Remember these common job scam indicators.</p>
+    </div>
 
     <div class="cards">
-      <article>
-        <b>💸 Pay to get hired</b>
-        <p>Registration, training, or security fees demanded before employment.</p>
+      <article class="tip-card tip-purple">
+        <div class="tip-icon">💸</div>
+        <h3>Pay to get hired</h3>
+        <p>Be careful when someone demands registration, training, or security fees before employment.</p>
       </article>
 
-      <article>
-        <b>📩 Unverified contacts</b>
-        <p>Recruiters using unrelated email addresses or unofficial channels.</p>
+      <article class="tip-card tip-blue">
+        <div class="tip-icon">📩</div>
+        <h3>Unverified contacts</h3>
+        <p>Check recruiters using unrelated email addresses or unofficial communication channels.</p>
       </article>
 
-      <article>
-        <b>🔐 Requests for secrets</b>
-        <p>Never share OTPs, passwords, or banking credentials.</p>
+      <article class="tip-card tip-cyan">
+        <div class="tip-icon">🔐</div>
+        <h3>Requests for secrets</h3>
+        <p>Never share OTPs, passwords, or banking credentials with recruiters.</p>
       </article>
     </div>
   </section>
@@ -105,7 +150,8 @@
 </main>
 
 <footer>
-  ScamLens AI · Student project prototype · Verify employers independently.
+  <b>🛡️ ScamLens AI</b>
+  <p>Student project prototype · Verify employers independently.</p>
 </footer>
 
 <script src="app.js"></script>
