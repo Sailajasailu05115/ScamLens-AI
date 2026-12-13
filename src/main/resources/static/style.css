@@ -76,7 +76,7 @@ header nav a:hover {
 .hero {
   width: 100%;
   min-height: 480px;
-  padding: 35px max(5%, calc((100% - 1200px) / 2));
+  padding: 40px 6%;
   background: linear-gradient(
     120deg,
     #111735,
@@ -84,9 +84,9 @@ header nav a:hover {
     #5140a5
   );
   color: white;
-  display: flex;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
-  justify-content: center;
   gap: 55px;
   overflow: hidden;
 }
@@ -94,13 +94,12 @@ header nav a:hover {
 /* LEFT SIDE IMAGE */
 
 .hero-visual {
-  position: relative;
-  width: 48%;
-  height: 360px;
+  width: 100%;
+  height: 400px;
   display: flex;
   align-items: center;
   justify-content: center;
-  flex-shrink: 0;
+  min-width: 0;
 }
 
 .hero-image {
@@ -110,33 +109,10 @@ header nav a:hover {
   display: block;
 }
 
-/* FLOATING CARDS */
-
-.floating-card {
-  position: absolute;
-  background: white;
-  color: #30385d;
-  padding: 14px 17px;
-  border-radius: 12px;
-  font-size: 12px;
-  font-weight: 800;
-  box-shadow: 0 12px 35px #080c2c55;
-}
-
-.card-one {
-  top: 25px;
-  right: 0;
-}
-
-.card-two {
-  bottom: 25px;
-  left: 0;
-}
-
 /* RIGHT SIDE BRAND NAME */
 
 .hero-brand {
-  flex: 1;
+  min-width: 0;
   text-align: left;
 }
 
@@ -145,13 +121,8 @@ header nav a:hover {
   font-size: clamp(48px, 5vw, 76px);
   font-weight: 900;
   line-height: 1.15;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
   margin: 0;
-}
-
-.hero-brand h1 span {
-  display: inline;
-  color: #ffffff;
 }
 
 /* BUTTONS */
@@ -478,14 +449,17 @@ footer p {
   }
 
   .hero {
-    flex-direction: column;
-    padding: 35px 20px;
-    gap: 10px;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 30px 20px;
   }
 
   .hero-visual {
-    width: 100%;
     height: 260px;
+  }
+
+  .hero-brand {
+    text-align: center;
   }
 
   .hero-brand h1 {
