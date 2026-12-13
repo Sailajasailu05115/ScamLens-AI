@@ -554,3 +554,84 @@ footer p {
     font-size: 37px;
   }
 }
+
+/* =================================
+   SCAMLENS AI - PREMIUM BACKGROUND
+================================= */
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 35%, #e9e5ff80, transparent 38%),
+    radial-gradient(ellipse at 90% 70%, #e3f5ff80, transparent 38%),
+    linear-gradient(135deg, #f8f7ff, #f1f4ff);
+}
+
+/* Premium navigation */
+
+header {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 4px 25px #303d8308;
+}
+
+/* Section headings */
+
+.section-heading {
+  position: relative;
+  padding: 22px 24px;
+  border-radius: 16px;
+}
+
+/* Scanner and company cards */
+
+.panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e6e1ff;
+  box-shadow: 0 18px 55px #6253b510;
+  transition: box-shadow 0.3s ease;
+}
+
+.panel:hover {
+  box-shadow: 0 20px 60px #6253b51c;
+}
+
+/* Scanner section */
+
+.scanner-panel {
+  background: linear-gradient(145deg, #ffffff, #f8f6ff);
+}
+
+/* Company section */
+
+.company-panel {
+  background: linear-gradient(145deg, #ffffff, #f3f9ff);
+}
+
+/* Warning cards */
+
+.tip-card {
+  border: 1px solid #e7e5fa;
+  box-shadow: 0 12px 35px #49418b12;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px #49418b20;
+}
+
+/* Better input styling */
+
+input,
+textarea {
+  border-color: #e2e2f3;
+  background: #fafaff;
+}
+
+/* Smooth visual consistency */
+
+::selection {
+  background: #7655e8;
+  color: white;
+}
+
