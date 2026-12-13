@@ -253,22 +253,21 @@ header nav a:hover {
 .company-heading {
   margin-top: 85px;
 }
-
-/* PANELS AND FORMS */
 .panel {
-  max-width: 1200px;
-  width: calc(100% - 48px);
-  margin: 0 auto 65px;
-  padding: 34px;
-  background: #ffffff;
-  border: 1px solid #d9dee7;
-  border-radius: 19px;
-  box-shadow: 0 15px 40px #11173530;
-  transition: box-shadow .3s ease;
+    width: 80%;
+    max-width: none;
+    margin: 0 auto 65px;
+    padding: 34px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #d9deef;
+    border-radius: 19px;
+    box-shadow: 0 15px 40px #11173530;
+    transition: box-shadow .3s ease;
 }
 
 .panel:hover {
-  box-shadow: 0 20px 50px #11173540;
+    box-shadow: 0 20px 50px #11173540;
 }
 
 .panel-heading {
