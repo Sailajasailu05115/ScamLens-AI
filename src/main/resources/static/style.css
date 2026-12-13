@@ -17,7 +17,12 @@
 
 body {
   margin: 0;
-  background: #f7f8ff;
+  background: linear-gradient(
+    135deg,
+    #343A46 0%,
+    #414957 50%,
+    #343A46 100%
+  );
   color: var(--ink);
   font-family: Inter, Arial, sans-serif;
 }
@@ -26,7 +31,7 @@ body {
 
 header {
   min-height: 76px;
-  background: white;
+  background: #ffffff;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -35,6 +40,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 10;
+  box-shadow: 0 4px 25px #11173512;
 }
 
 .brand {
@@ -216,26 +222,30 @@ header nav a:hover {
 .section-heading {
   max-width: 900px;
   margin: 75px auto 30px;
-  padding: 0 24px;
+  padding: 22px 24px;
+  border-radius: 16px;
+  position: relative;
+  color: #ffffff;
 }
 
 .section-tag {
-  color: var(--purple);
+  color: #c4b5fd;
 }
 
 .section-heading h2 {
   font-size: 34px;
   margin: 14px 0 10px;
   letter-spacing: -1px;
+  color: #ffffff;
 }
 
 .section-heading h2 em {
-  color: var(--purple);
+  color: #c4b5fd;
   font-style: normal;
 }
 
 .section-heading p {
-  color: var(--muted);
+  color: #e0e4ec;
   line-height: 1.7;
   font-size: 14px;
 }
@@ -250,10 +260,15 @@ header nav a:hover {
   max-width: 900px;
   margin: 0 auto 65px;
   padding: 34px;
-  background: white;
-  border: 1px solid var(--line);
+  background: #ffffff;
+  border: 1px solid #d9dee7;
   border-radius: 19px;
-  box-shadow: 0 15px 50px #303d8310;
+  box-shadow: 0 15px 40px #11173530;
+  transition: box-shadow .3s ease;
+}
+
+.panel:hover {
+  box-shadow: 0 20px 50px #11173540;
 }
 
 .panel-heading {
@@ -317,7 +332,7 @@ textarea {
   padding: 14px 15px;
   border: 1px solid #e0e4f2;
   border-radius: 10px;
-  background: #fafbff;
+  background: #f7f8fa;
   color: var(--ink);
   font: 14px Arial, sans-serif;
   outline: none;
@@ -402,7 +417,9 @@ textarea {
 /* WARNING CARDS */
 
 .tips-section {
-  padding: 10px 20px 85px;
+  background: #414957;
+  padding: 35px 20px 85px;
+  border-radius: 24px;
 }
 
 .tips-section .section-heading {
@@ -419,11 +436,11 @@ textarea {
 }
 
 .tip-card {
-  background: white;
+  background: #ffffff;
   padding: 26px;
   border-radius: 16px;
-  border: 1px solid var(--line);
-  box-shadow: 0 10px 35px #303d830c;
+  border: 1px solid #d9dee7;
+  box-shadow: 0 12px 30px #11173525;
   transition: transform .2s;
 }
 
@@ -554,75 +571,3 @@ footer p {
     font-size: 37px;
   }
 }
-
-/* =================================
-   SCAMLENS AI - PREMIUM BACKGROUND
-================================= */
-
-body {
-  background:
-    radial-gradient(ellipse at 10% 35%, #e9e5ff80, transparent 38%),
-    radial-gradient(ellipse at 90% 70%, #e3f5ff80, transparent 38%),
-    linear-gradient(135deg, #f8f7ff, #f1f4ff);
-}
-
-/* Premium navigation */
-
-header {
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(14px);
-  box-shadow: 0 4px 25px #303d8308;
-}
-
-/* Section headings */
-
-.section-heading {
-  position: relative;
-  padding: 22px 24px;
-  border-radius: 16px;
-}
-
-/* Scanner and company cards */
-
-.panel {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid #e6e1ff;
-  box-shadow: 0 18px 55px #6253b510;
-  transition: box-shadow 0.3s ease;
-}
-
-.panel:hover {
-  box-shadow: 0 20px 60px #6253b51c;
-}
-
-
-/* PREMIUM SECTION BACKGROUNDS */
-
-#check {
-  background: linear-gradient(120deg, #eeeaff, #f4f1ff);
-  border-radius: 18px;
-  padding: 28px 24px;
-}
-
-.company-heading {
-  background: linear-gradient(120deg, #eaf5ff, #f1f7ff);
-  border-radius: 18px;
-  padding: 28px 24px;
-}
-
-.tips-section {
-  background: linear-gradient(135deg, #f0edff, #edf6ff);
-  border-radius: 24px;
-  padding: 35px 20px 85px;
-}
-
-/* Cleaner white cards */
-
-.panel,
-.tip-card {
-  background-color: #ffffff;
-  border: 1px solid #e3e3f5;
-  box-shadow: 0 12px 35px rgba(75, 65, 150, 0.10);
-}
-
-
