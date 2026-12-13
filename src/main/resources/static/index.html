@@ -1,4 +1,5 @@
 
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -22,23 +23,27 @@
 
 <main>
 
-  <!-- HERO SECTION -->
   <section class="hero">
-
+    <div class="hero-content">
+      <span class="hero-tag">✦ SMARTER JOB SAFETY PLATFORM</span>
+      <h1>Find scams before<br>they <em>find you.</em></h1>
+      <p>
+        Make smarter career decisions. Analyze suspicious job offers
+        and explore company information before sharing your money
+        or personal details.
+      </p>
+      <a class="btn hero-btn" href="#check">Start Job Analysis <span>→</span></a>
+      <div class="hero-note">🔒 Your job safety starts here</div>
+    </div>
     <div class="hero-visual">
-      <img
-        src="/hero-cyber.png"
-        alt="ScamLens AI Cybersecurity"
-        class="hero-image">
+      <div class="shield-circle">
+        <div class="shield">🛡️</div>
+      </div>
+      <div class="floating-card card-one">✓ Job offer analysis</div>
+      <div class="floating-card card-two">✦ Company research</div>
     </div>
-
-    <div class="hero-brand">
-      <h1>ScamLens AI</h1>
-    </div>
-
   </section>
 
-  <!-- JOB SCAM DETECTION -->
   <section class="section-heading" id="check">
     <span class="section-tag">01 — JOB SCAM DETECTION</span>
     <h2>Check before you <em>accept.</em></h2>
@@ -46,7 +51,6 @@
   </section>
 
   <section class="panel scanner-panel">
-
     <div class="panel-heading">
       <div class="panel-icon purple-icon">🔍</div>
       <div>
@@ -56,9 +60,7 @@
     </div>
 
     <form id="f">
-
       <div class="grid">
-
         <label>Job title
           <input name="jobTitle" placeholder="Junior Java Developer">
         </label>
@@ -79,25 +81,17 @@
           <input name="jobUrl" placeholder="https://...">
         </label>
 
-        <label class="full">
-          Job description / recruiter message *
-          <textarea name="description" required rows="6"
-            placeholder="Paste the job details here..."></textarea>
+        <label class="full">Job description / recruiter message *
+          <textarea name="description" required rows="6" placeholder="Paste the job details here..."></textarea>
         </label>
-
       </div>
 
-      <button class="btn" type="submit">
-        Analyze Job Offer →
-      </button>
-
+      <button class="btn" type="submit">Analyze Job Offer →</button>
     </form>
 
     <div id="result" hidden></div>
-
   </section>
 
-  <!-- COMPANY INTELLIGENCE -->
   <section class="section-heading company-heading" id="company">
     <span class="section-tag">02 — COMPANY VERIFICATION</span>
     <h2>Know the company <em>behind the offer.</em></h2>
@@ -105,7 +99,6 @@
   </section>
 
   <section class="panel company-panel">
-
     <div class="panel-heading">
       <div class="panel-icon cyan-icon">🏢</div>
       <div>
@@ -115,30 +108,19 @@
     </div>
 
     <form id="companyForm">
-
       <label>Company name
-        <input id="companyQuery"
-               name="companyQuery"
-               required
-               minlength="2"
-               placeholder="Example: Microsoft">
+        <input id="companyQuery" name="companyQuery" required minlength="2" placeholder="Example: Microsoft">
       </label>
 
-      <button class="btn company-btn"
-              id="companySearchButton"
-              type="submit">
+      <button class="btn company-btn" id="companySearchButton" type="submit">
         Search Company →
       </button>
-
     </form>
 
     <div id="companyResult" hidden></div>
-
   </section>
 
-  <!-- WARNING SIGNS -->
   <section class="tips-section">
-
     <div class="section-heading">
       <span class="section-tag">03 — STAY ALERT</span>
       <h2>Warning signs to <em>watch.</em></h2>
@@ -146,36 +128,24 @@
     </div>
 
     <div class="cards">
-
       <article class="tip-card tip-purple">
         <div class="tip-icon">💸</div>
         <h3>Pay to get hired</h3>
-        <p>
-          Be careful when someone demands registration,
-          training, or security fees before employment.
-        </p>
+        <p>Be careful when someone demands registration, training, or security fees before employment.</p>
       </article>
 
       <article class="tip-card tip-blue">
         <div class="tip-icon">📩</div>
         <h3>Unverified contacts</h3>
-        <p>
-          Check recruiters using unrelated email addresses
-          or unofficial communication channels.
-        </p>
+        <p>Check recruiters using unrelated email addresses or unofficial communication channels.</p>
       </article>
 
       <article class="tip-card tip-cyan">
         <div class="tip-icon">🔐</div>
         <h3>Requests for secrets</h3>
-        <p>
-          Never share OTPs, passwords, or banking credentials
-          with recruiters.
-        </p>
+        <p>Never share OTPs, passwords, or banking credentials with recruiters.</p>
       </article>
-
     </div>
-
   </section>
 
 </main>
@@ -186,6 +156,5 @@
 </footer>
 
 <script src="app.js"></script>
-
 </body>
 </html>
