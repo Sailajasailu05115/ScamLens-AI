@@ -555,3 +555,13 @@ footer p {
   }
 }
 
+/* CYBER SECURITY HERO IMAGE */
+
+.hero-image {
+  width: 310px;
+  height: 280px;
+  object-fit: contain;
+  display: block;
+}
+
+
