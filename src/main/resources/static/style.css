@@ -76,7 +76,7 @@ header nav a:hover {
 .hero {
   width: 100%;
   min-height: 480px;
-  padding: 40px 6%;
+  padding: 40px max(5%, calc((100% - 1200px) / 2));
   background: linear-gradient(
     120deg,
     #111735,
@@ -85,7 +85,7 @@ header nav a:hover {
   );
   color: white;
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
   gap: 55px;
   overflow: hidden;
@@ -95,34 +95,38 @@ header nav a:hover {
 
 .hero-visual {
   width: 100%;
-  height: 400px;
+  max-width: 600px;
+  height: 360px;
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 0;
 }
 
 .hero-image {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  display: block;
+  object-position: center;
 }
 
 /* RIGHT SIDE BRAND NAME */
 
 .hero-brand {
+  width: 100%;
   min-width: 0;
   text-align: left;
 }
 
 .hero-brand h1 {
   color: #ffffff;
-  font-size: clamp(48px, 5vw, 76px);
+  font-size: clamp(42px, 4.5vw, 70px);
   font-weight: 900;
   line-height: 1.15;
   letter-spacing: 1px;
   margin: 0;
+  white-space: nowrap;
 }
 
 /* BUTTONS */
@@ -455,6 +459,7 @@ footer p {
   }
 
   .hero-visual {
+    max-width: 100%;
     height: 260px;
   }
 
@@ -464,6 +469,7 @@ footer p {
 
   .hero-brand h1 {
     font-size: 42px;
+    white-space: normal;
   }
 
   .section-heading {
