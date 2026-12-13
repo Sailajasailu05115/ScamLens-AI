@@ -1,5 +1,4 @@
 
-
 :root {
   --navy: #111735;
   --purple: #7655e8;
@@ -87,8 +86,8 @@ header nav a:hover {
   color: white;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 40px;
+  justify-content: center;
+  gap: 55px;
   overflow: hidden;
 }
 
@@ -96,8 +95,8 @@ header nav a:hover {
 
 .hero-visual {
   position: relative;
-  width: 55%;
-  height: 380px;
+  width: 48%;
+  height: 360px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -125,20 +124,20 @@ header nav a:hover {
 }
 
 .card-one {
-  top: 30px;
-  right: 10px;
+  top: 25px;
+  right: 0;
 }
 
 .card-two {
-  bottom: 35px;
-  left: 10px;
+  bottom: 25px;
+  left: 0;
 }
 
 /* RIGHT SIDE BRAND NAME */
 
 .hero-brand {
   flex: 1;
-  text-align: center;
+  text-align: left;
 }
 
 .hero-brand h1 {
@@ -151,7 +150,7 @@ header nav a:hover {
 }
 
 .hero-brand h1 span {
-  display: block;
+  display: inline;
   color: #ffffff;
 }
 
