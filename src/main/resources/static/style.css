@@ -554,3 +554,75 @@ footer p {
     font-size: 37px;
   }
 }
+
+/* =================================
+   SCAMLENS AI - PREMIUM BACKGROUND
+================================= */
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 35%, #e9e5ff80, transparent 38%),
+    radial-gradient(ellipse at 90% 70%, #e3f5ff80, transparent 38%),
+    linear-gradient(135deg, #f8f7ff, #f1f4ff);
+}
+
+/* Premium navigation */
+
+header {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 4px 25px #303d8308;
+}
+
+/* Section headings */
+
+.section-heading {
+  position: relative;
+  padding: 22px 24px;
+  border-radius: 16px;
+}
+
+/* Scanner and company cards */
+
+.panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #e6e1ff;
+  box-shadow: 0 18px 55px #6253b510;
+  transition: box-shadow 0.3s ease;
+}
+
+.panel:hover {
+  box-shadow: 0 20px 60px #6253b51c;
+}
+
+
+/* PREMIUM SECTION BACKGROUNDS */
+
+#check {
+  background: linear-gradient(120deg, #eeeaff, #f4f1ff);
+  border-radius: 18px;
+  padding: 28px 24px;
+}
+
+.company-heading {
+  background: linear-gradient(120deg, #eaf5ff, #f1f7ff);
+  border-radius: 18px;
+  padding: 28px 24px;
+}
+
+.tips-section {
+  background: linear-gradient(135deg, #f0edff, #edf6ff);
+  border-radius: 24px;
+  padding: 35px 20px 85px;
+}
+
+/* Cleaner white cards */
+
+.panel,
+.tip-card {
+  background-color: #ffffff;
+  border: 1px solid #e3e3f5;
+  box-shadow: 0 12px 35px rgba(75, 65, 150, 0.10);
+}
+
+
